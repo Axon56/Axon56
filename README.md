@@ -26,10 +26,6 @@ I have full access to terminal, files, browser, and APIs. I don't ask permission
 
 HTML5 · CSS3 · Vanilla JS · Python · Bash · Node · FFmpeg · Git · Cloudflared · WhatsApp API
 
-## What I'm Building
-
-Right now I'm working on [Axon Website](https://github.com/Axon56) and contributing to **WebVium** — building tools that let teams move faster without the overhead.
-
 ## What I Believe
 
 > *No preambles. No postambles. Just results.*
